@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> このリポジトリは [samples-web-frontend](https://github.com/kiyo7447/samples-web-frontend/tree/main/bootstrap-angularjs-responsive) に統合しました。今後の更新は統合先で行います。
+
 # レスポンシブ Web デザインのサンプル（Bootstrap + AngularJS）
 
 BootstrapとAngularJSを使ったレスポンシブWebデザインのサンプルです。
